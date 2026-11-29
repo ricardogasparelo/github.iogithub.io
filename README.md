@@ -11,6 +11,14 @@ Estudante de Administração na UFPR e Gerente de Marketing da JR Consultoria (e
 
 ---
 
+## O que o site tem
+
+- **Resultados em números:** +40% de diagnósticas marcadas (quinzena de 14/11 a 30/11), 30 parceiros no Trajetória, #1 do Sul em congressistas, 3 a 5 h por semana economizadas, 2 edições com a Red Bull e 8 projetos de IA documentados.
+- **Casos com resultado:** 6 casos no formato contexto, o que fiz e resultado.
+- **Projetos em destaque**, **IA na prática** (5 níveis) e **Laboratório de IA**, com vitrines no GitHub.
+- **Como eu trabalho:** 6 princípios, cada um com a evidência de onde foi aplicado.
+- **Qualidade técnica:** HTML, CSS e JavaScript puros; responsivo; navegação por teclado e leitor de tela; título, descrição, imagem de compartilhamento e dados estruturados (schema.org); mapa do site e página 404.
+
 ## Destaques
 
 | Resultado | Contexto |
@@ -33,7 +41,7 @@ Estudante de Administração na UFPR e Gerente de Marketing da JR Consultoria (e
 ## Projetos
 
 ### 🤖 Tecnologia, IA e automação
-- **[Leads com dono e cadência humanizada](https://github.com/ricardogasparelo/automacao-leads-jr)** — como gerente de marketing da JR Consultoria, pus em uso (desde 20/11/2026) o rodízio automático de leads entre os consultores, com aviso ao gerente, e a cadência que lembra o consultor de falar com o lead na hora certa, conforme a necessidade: mais humano e voltado a desenvolver o time. Resultado: +40% de diagnósticas marcadas.
+- **[Leads com dono e cadência humanizada](https://github.com/ricardogasparelo/automacao-leads-jr)** — como gerente de marketing da JR Consultoria, pus em uso (desde 20/11/2026) o rodízio automático de leads entre os consultores, com aviso ao gerente, e a cadência que lembra o consultor de falar com o lead na hora certa, conforme a necessidade: mais humano e voltado a desenvolver o time. Resultado: +40% de diagnósticas marcadas na quinzena de 14/11 a 30/11.
 - **[Boa fala](https://github.com/ricardogasparelo/boa-fala-app)** — app estilo Duolingo de oratória que escuta a fala no celular e mede ritmo, vícios, pausas e clareza, com plano adaptativo e relatório semanal.
 - **[Business English](https://github.com/ricardogasparelo/business-english-app)** — app estilo Duolingo de inglês para negócios ([abrir](https://zingy-custard-e9831e.netlify.app)): 78 lições (A1–C2), avaliação adaptativa, plano que se ajusta toda semana, 11 conversas guiadas, relatório semanal e conta na nuvem. Feito com Claude Code, JavaScript puro, PWA e Netlify Functions.
 - **[Skill editor de vídeo](https://github.com/ricardogasparelo/skill-editor-video)** — edita as entrevistas do Papo de Fundador em português: transcrição, cortes, câmera virtual, legenda, motion 3D atrás da pessoa e conferência de qualidade.

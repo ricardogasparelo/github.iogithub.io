@@ -3,12 +3,27 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Ricardo Gasparelo — Gestão, Dados, Automação e Marketing</title>
-<meta name="description" content="Portfólio de Ricardo Friedrich Gasparelo: gestão de projetos, dados, marketing e projetos com IA (agentes, skills do Claude Code e os apps Business English e Boa fala). Administração · UFPR.">
+<title>Ricardo Gasparelo — Gerente de Marketing, Dados e Automação com IA</title>
+<meta name="description" content="Gerente de Marketing da JR Consultoria e estudante de Administração na UFPR. Projetos de gestão, dados e automação com IA, com resultados mensuráveis.">
+<meta name="author" content="Ricardo Friedrich Gasparelo">
 <meta name="theme-color" content="#0a0a0b">
-<meta property="og:title" content="Ricardo Gasparelo — Portfólio">
-<meta property="og:description" content="Gestão, dados, marketing e projetos com IA: agentes, skills e um app de inglês estilo Duolingo. Estudante de Administração na UFPR.">
+<link rel="canonical" href="https://githubiogithubio.vercel.app/">
+<meta property="og:title" content="Ricardo Gasparelo — Gestão, dados e automação com IA">
+<meta property="og:description" content="Gerente de Marketing da JR Consultoria. Casos com resultado, apps e agentes de IA no ar e um método de trabalho documentado.">
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://githubiogithubio.vercel.app/">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:image" content="https://githubiogithubio.vercel.app/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Ricardo Gasparelo: gestão, dados e automação com IA">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Ricardo Gasparelo — Gestão, dados e automação com IA">
+<meta name="twitter:description" content="Casos com resultado, apps e agentes de IA no ar e um método de trabalho documentado.">
+<meta name="twitter:image" content="https://githubiogithubio.vercel.app/og.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Ricardo Friedrich Gasparelo","url":"https://githubiogithubio.vercel.app/","jobTitle":"Gerente de Marketing","worksFor":{"@type":"Organization","name":"JR Consultoria"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Universidade Federal do Paraná"},"address":{"@type":"PostalAddress","addressLocality":"Curitiba","addressRegion":"PR","addressCountry":"BR"},"knowsAbout":["Gestão de projetos","Marketing","Automação com IA","Análise de dados","Gestão comercial","Eventos e parcerias"],"knowsLanguage":["pt","es","en"],"sameAs":["https://www.linkedin.com/in/ricardo-gasparelo-212381380/","https://github.com/ricardogasparelo"]}
+</script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a0a0b'/%3E%3Ctext x='50%25' y='58%25' text-anchor='middle' font-family='Georgia' font-style='italic' font-size='34' fill='%23d7ff3a'%3ERG%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -433,6 +448,83 @@ section{position:relative}
 .lf__res b{font-family:var(--serif);font-style:italic;font-weight:400;font-size:34px;line-height:1;color:var(--accent)}
 .lf__note{margin-top:auto;font-family:var(--mono);font-size:10.5px;color:var(--muted)}
 
+
+/* =========================================================
+   PROFISSIONALIZAÇÃO: skip link, números, casos, método
+   ========================================================= */
+.skip{position:absolute;left:12px;top:-60px;z-index:300;background:var(--accent);color:var(--accent-ink);padding:10px 16px;border-radius:999px;font-weight:600;font-size:14px;transition:top .2s}
+.skip:focus{top:12px}
+.numbers--6{grid-template-columns:repeat(3,1fr)}
+.numbers--6 .num{border-bottom:1px solid var(--line);padding-left:26px}
+.numbers--6 .num:nth-child(3n+1){padding-left:0}
+.numbers--6 .num:nth-child(3n){border-right:0}
+.numbers--6 .num p{max-width:340px}
+@media (max-width:900px){
+  .numbers--6{grid-template-columns:1fr 1fr}
+  .numbers--6 .num{padding-left:26px;border-right:1px solid var(--line)}
+  .numbers--6 .num:nth-child(odd){padding-left:0}
+  .numbers--6 .num:nth-child(even){border-right:0}
+}
+@media (max-width:520px){.numbers--6{grid-template-columns:1fr}.numbers--6 .num,.numbers--6 .num:nth-child(odd),.numbers--6 .num:nth-child(even){padding-left:0;border-right:0}}
+
+.cases__head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:clamp(30px,5vw,60px)}
+.cases__head p{max-width:400px;color:var(--ink-2);margin:0}
+.cases{display:grid;grid-template-columns:minmax(230px,310px) 1fr;gap:clamp(22px,4vw,56px);align-items:start}
+.cases__nav{display:flex;flex-direction:column;gap:8px;position:sticky;top:96px}
+.cases__tab{display:flex;gap:12px;align-items:flex-start;text-align:left;width:100%;padding:14px 16px;border:1px solid var(--line);border-radius:16px;color:var(--ink-2);background:transparent;transition:border-color .35s,background .35s,transform .35s var(--ease)}
+.cases__tab:hover{border-color:var(--line-2);transform:translateX(3px)}
+.cases__tab .n{font-family:var(--mono);font-size:11px;color:var(--muted);padding-top:3px}
+.cases__tab b{display:block;font-weight:500;color:var(--ink);font-size:15.5px;line-height:1.25}
+.cases__tab small{display:block;color:var(--muted);font-size:12.5px;margin-top:2px}
+.cases__tab[aria-selected="true"]{border-color:rgba(215,255,58,.5);background:rgba(215,255,58,.05)}
+.cases__tab[aria-selected="true"] .n{color:var(--accent)}
+.case{border:1px solid var(--line);border-radius:var(--radius);background:linear-gradient(160deg,var(--bg-3),var(--bg-2));padding:clamp(22px,3vw,40px);position:relative;overflow:hidden}
+.case[hidden]{display:none}
+.case.is-on{animation:caseIn .55s var(--ease)}
+@keyframes caseIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.js .case:not(.is-on){display:none}
+.case::after{content:"";position:absolute;right:-90px;top:-90px;width:260px;height:260px;border-radius:50%;background:radial-gradient(closest-side,rgba(215,255,58,.12),transparent);pointer-events:none}
+.case__meta{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;color:var(--muted);margin-bottom:14px}
+.case__meta em{font-style:normal;color:var(--accent)}
+.case h3{font-size:clamp(28px,3.4vw,46px);line-height:1;letter-spacing:-.04em;font-weight:500;margin:0 0 22px;max-width:640px}
+.case__grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(18px,2.4vw,32px)}
+.case__blk h4{margin:0 0 8px;font-family:var(--mono);font-size:11.5px;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);font-weight:500}
+.case__blk p{margin:0;color:var(--ink-2);font-size:15.5px}
+.case__blk ul{margin:0;padding:0;list-style:none;display:grid;gap:8px;color:var(--ink-2);font-size:15px}
+.case__blk li{display:flex;gap:10px}
+.case__blk li::before{content:"↳";color:var(--accent);font-family:var(--mono)}
+.case__res{grid-column:1/-1;display:flex;align-items:center;gap:clamp(16px,3vw,32px);border:1px solid rgba(215,255,58,.4);border-radius:18px;padding:clamp(16px,2.4vw,26px);background:rgba(215,255,58,.05)}
+.case__kpi{font-family:var(--serif);font-style:italic;font-size:clamp(48px,7vw,92px);line-height:.9;color:var(--accent);letter-spacing:-.03em;white-space:nowrap}
+.case__res h4{margin:0 0 6px}
+.case__res p{color:var(--ink);font-size:16.5px}
+.case__key{grid-column:1/-1;border-left:2px solid var(--accent);padding:2px 0 2px 16px}
+.case__key p{color:var(--ink);font-size:16px}
+.case__foot{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;margin-top:22px}
+.case__foot .tags{margin-top:0}
+.case__foot .ulink{font-size:15px}
+@media (max-width:900px){
+  .cases{grid-template-columns:1fr}
+  .cases__nav{position:static;flex-direction:row;overflow-x:auto;scrollbar-width:none;margin:0 calc(var(--gutter)*-1);padding:0 var(--gutter) 4px}
+  .cases__nav::-webkit-scrollbar{display:none}
+  .cases__tab{width:auto;white-space:nowrap;flex:none}
+  .cases__tab small{display:none}
+  .case__grid{grid-template-columns:1fr}
+  .case__res{flex-direction:column;align-items:flex-start}
+}
+
+.way__grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+@media (max-width:1000px){.way__grid{grid-template-columns:1fr 1fr}}
+@media (max-width:640px){.way__grid{grid-template-columns:1fr}}
+.way__card{border:1px solid var(--line);border-radius:20px;padding:24px;background:linear-gradient(160deg,var(--bg-3),var(--bg-2));display:flex;flex-direction:column;gap:10px;transition:transform .5s var(--ease),border-color .4s}
+.way__card:hover{transform:translateY(-4px);border-color:rgba(215,255,58,.4)}
+.way__n{font-family:var(--serif);font-style:italic;font-size:44px;line-height:1;color:var(--accent)}
+.way__card h4{margin:0;font-size:22px;line-height:1.1;letter-spacing:-.03em;font-weight:500}
+.way__card p{margin:0;color:var(--ink-2);font-size:15px}
+.way__ev{margin-top:auto;padding-top:10px;border-top:1px solid var(--line);color:var(--muted);font-size:11px;text-transform:none;letter-spacing:.02em}
+.footer__links{display:flex;gap:18px;flex-wrap:wrap}
+.footer__links a{color:var(--ink-2);transition:color .3s}
+.footer__links a:hover{color:var(--accent)}
+
 /* =========================================================
    BUSINESS ENGLISH PANEL + LABORATÓRIO DE IA
    ========================================================= */
@@ -737,6 +829,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 </style>
 </head>
 <body class="is-loading">
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
 
 <a class="sr" href="#conteudo">Pular para o conteúdo</a>
 <div class="grain" aria-hidden="true"></div>
@@ -763,10 +856,10 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     <a href="#topo" class="logo" aria-label="Ricardo Gasparelo, início"><span class="logo__mark">RG</span><span>Ricardo Gasparelo</span></a>
     <nav class="nav__links" aria-label="Principal">
       <a class="roll" href="#sobre"><span>Sobre</span><span aria-hidden="true">Sobre</span></a>
+      <a class="roll" href="#casos"><span>Casos</span><span aria-hidden="true">Casos</span></a>
       <a class="roll" href="#projetos"><span>Projetos</span><span aria-hidden="true">Projetos</span></a>
       <a class="roll" href="#ia"><span>IA na prática</span><span aria-hidden="true">IA na prática</span></a>
       <a class="roll" href="#lab"><span>Laboratório</span><span aria-hidden="true">Laboratório</span></a>
-      <a class="roll" href="#competencias"><span>Competências</span><span aria-hidden="true">Competências</span></a>
       <a class="roll" href="#trajetoria"><span>Trajetória</span><span aria-hidden="true">Trajetória</span></a>
       <a class="roll" href="#contato"><span>Contato</span><span aria-hidden="true">Contato</span></a>
     </nav>
@@ -782,12 +875,14 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <div class="menu" id="menu" aria-hidden="true">
   <nav aria-label="Menu móvel">
     <a href="#sobre"><span><small>01</small>Sobre</span></a>
-    <a href="#projetos"><span><small>02</small>Projetos</span></a>
-    <a href="#ia"><span><small>03</small>IA na prática</span></a>
-    <a href="#lab"><span><small>04</small>Laboratório de IA</span></a>
-    <a href="#competencias"><span><small>05</small>Competências</span></a>
-    <a href="#trajetoria"><span><small>06</small>Trajetória</span></a>
-    <a href="#contato"><span><small>07</small>Contato</span></a>
+    <a href="#casos"><span><small>02</small>Casos com resultado</span></a>
+    <a href="#projetos"><span><small>03</small>Projetos</span></a>
+    <a href="#ia"><span><small>04</small>IA na prática</span></a>
+    <a href="#lab"><span><small>05</small>Laboratório de IA</span></a>
+    <a href="#metodo"><span><small>06</small>Como eu trabalho</span></a>
+    <a href="#competencias"><span><small>07</small>Competências</span></a>
+    <a href="#trajetoria"><span><small>08</small>Trajetória</span></a>
+    <a href="#contato"><span><small>09</small>Contato</span></a>
   </nav>
   <div class="menu__foot mono"><span>ricardogasparelo@gmail.com</span><a href="https://github.com/ricardogasparelo" target="_blank" rel="noopener">GitHub ↗</a><a href="Curriculo_Ricardo_Gasparelo.pdf" download class="accent">Baixar currículo ↓</a></div>
 </div>
@@ -860,11 +955,100 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
       </div>
     </div>
 
-    <div class="numbers" style="margin-top:clamp(80px,10vw,140px)">
-      <div class="num" data-reveal="fade" style="--d:0s"><span class="num__bar"></span><div class="num__v"><span data-count="30">0</span></div><p>parceiros no Trajetória 2026, recorde da história da feira</p></div>
-      <div class="num" data-reveal="fade" style="--d:.12s"><span class="num__bar"></span><div class="num__v"><small>#</small><span data-count="1">0</span></div><p>feira de carreiras universitária do Sul em congressistas inscritos</p></div>
+    <div class="numbers numbers--6" style="margin-top:clamp(80px,10vw,140px)">
+      <div class="num" data-reveal="fade" style="--d:0s"><span class="num__bar"></span><div class="num__v"><small>+</small><span data-count="40">0</span><small>%</small></div><p>de diagnósticas marcadas na quinzena de 14/11 a 30/11, com o rodízio e a cadência de leads na JR</p></div>
+      <div class="num" data-reveal="fade" style="--d:.08s"><span class="num__bar"></span><div class="num__v"><span data-count="30">0</span></div><p>parceiros no Trajetória 2026, recorde da história da feira</p></div>
+      <div class="num" data-reveal="fade" style="--d:.16s"><span class="num__bar"></span><div class="num__v"><small>#</small><span data-count="1">0</span></div><p>feira de carreiras universitária do Sul em congressistas inscritos</p></div>
       <div class="num" data-reveal="fade" style="--d:.24s"><span class="num__bar"></span><div class="num__v"><small>3–</small><span data-count="5">0</span><small>h</small></div><p>economizadas por semana com relatórios automatizados que o time usa</p></div>
-      <div class="num" data-reveal="fade" style="--d:.36s"><span class="num__bar"></span><div class="num__v"><span data-count="2">0</span><small>×</small></div><p>edições do Working Day em parceria com a Red Bull, uma delas com público recorde</p></div>
+      <div class="num" data-reveal="fade" style="--d:.32s"><span class="num__bar"></span><div class="num__v"><span data-count="2">0</span><small>×</small></div><p>edições do Working Day em parceria com a Red Bull, uma delas com público recorde</p></div>
+      <div class="num" data-reveal="fade" style="--d:.4s"><span class="num__bar"></span><div class="num__v"><span data-count="8">0</span></div><p>projetos de IA documentados no GitHub: apps, agentes e skills no ar</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- CASOS COM RESULTADO -->
+<section class="sec" id="casos" style="padding-top:0">
+  <div class="wrap">
+    <div class="cases__head">
+      <div>
+        <div class="label mono"><span data-scramble>02 — Casos com resultado</span></div>
+        <h2 class="h2"><span class="line-mask"><span class="split-up" data-split data-reveal-split>Problema, ação</span></span><span class="line-mask"><span class="split-up serif it" data-split data-reveal-split style="--d:.15s">e resultado</span></span></h2>
+      </div>
+      <p data-reveal>Seis casos no mesmo formato: o contexto, o que eu fiz e o que mudou. Só publico o que consigo sustentar; o que ainda não foi medido não entra.</p>
+    </div>
+    <div class="cases" data-reveal>
+      <div class="cases__nav" role="tablist" aria-label="Casos" aria-orientation="vertical">
+        <button class="cases__tab" role="tab" id="tab-1" aria-controls="caso-1" aria-selected="true"><span class="n">01</span><span><b>Leads com dono e cadência humanizada</b><small>JR Consultoria · nov/2026</small></span></button>
+        <button class="cases__tab" role="tab" id="tab-2" aria-controls="caso-2" aria-selected="false" tabindex="-1"><span class="n">02</span><span><b>Trajetória 2026</b><small>Feira de carreiras · UFPR</small></span></button>
+        <button class="cases__tab" role="tab" id="tab-3" aria-controls="caso-3" aria-selected="false" tabindex="-1"><span class="n">03</span><span><b>Working Day com a Red Bull</b><small>Evento de aquisição · UFPR</small></span></button>
+        <button class="cases__tab" role="tab" id="tab-4" aria-controls="caso-4" aria-selected="false" tabindex="-1"><span class="n">04</span><span><b>Relatórios que se montam sozinhos</b><small>Dados e automação</small></span></button>
+        <button class="cases__tab" role="tab" id="tab-5" aria-controls="caso-5" aria-selected="false" tabindex="-1"><span class="n">05</span><span><b>Business English</b><small>App de inglês para negócios</small></span></button>
+        <button class="cases__tab" role="tab" id="tab-6" aria-controls="caso-6" aria-selected="false" tabindex="-1"><span class="n">06</span><span><b>ResolveAgent</b><small>Agente de edição de vídeo</small></span></button>
+      </div>
+      <div class="cases__panels">
+        <article class="case is-on" id="caso-1" role="tabpanel" aria-labelledby="tab-1">
+          <div class="case__meta mono"><span>Gestão · Automação · Vendas</span><em>em uso desde 20/11</em></div>
+          <h3>Leads com dono e cadência humanizada</h3>
+          <div class="case__grid">
+            <div class="case__blk"><h4>Contexto</h4><p>Cada conversão gerava um alerta só para o celular do gerente comercial, que repassava o lead na mão, sem prazo e sem controle de quem atendeu.</p></div>
+            <div class="case__blk"><h4>O que eu fiz</h4><ul><li>Rodízio automático: cada lead vai para um consultor, em sequência, e o gerente recebe os dados do cliente e quem ficou com ele</li><li>Cadência que lembra o consultor, repassa o lead se ninguém assumir e muda o ritmo conforme a necessidade do lead</li><li>O aviso traz o histórico e uma sugestão de mensagem, mas quem conversa é o consultor</li></ul></div>
+            <div class="case__res"><div class="case__kpi">+40%</div><div><h4>Resultado</h4><p>de diagnósticas marcadas na quinzena de 14/11 a 30/11.</p></div></div>
+          <div class="case__blk case__key"><h4>Decisão-chave</h4><p>Automatizar o processo, não a relação: a conversa continua humana e o time se desenvolve.</p></div>
+          </div>
+          <div class="case__foot"><div class="tags"><span class="tag">Gestão comercial</span><span class="tag">Automação</span><span class="tag">Desenho de processos</span><span class="tag">Desenvolvimento de pessoas</span></div><a class="ulink" href="https://github.com/ricardogasparelo/automacao-leads-jr" target="_blank" rel="noopener">Ver no GitHub ↗</a></div>
+        </article>
+        <article class="case" id="caso-2" role="tabpanel" aria-labelledby="tab-2">
+          <div class="case__meta mono"><span>Gestão de evento · Parcerias</span><em>JR Consultoria · 2026</em></div>
+          <h3>Trajetória: a maior edição da feira em parceiros</h3>
+          <div class="case__grid">
+            <div class="case__blk"><h4>Contexto</h4><p>Feira que conecta grandes empresas a estudantes da UFPR, com vagas de estágio e trainee e palestras dadas pelos recrutadores. Fui responsável pela comunicação de ponta a ponta.</p></div>
+            <div class="case__blk"><h4>O que eu fiz</h4><ul><li>Branding, site, e-mail marketing e canal no WhatsApp</li><li>Pré e pós-venda dos stands e estrutura visual da feira</li><li>Venda das palestras para grandes empresas via LinkedIn</li><li>Captação de leads e de estudantes</li></ul></div>
+            <div class="case__res"><div class="case__kpi">30</div><div><h4>Resultado</h4><p>parceiros, o maior número da história da feira, e a feira de carreiras universitária com mais congressistas inscritos do Sul.</p></div></div>
+          </div>
+          <div class="case__foot"><div class="tags"><span class="tag">Parcerias B2B</span><span class="tag">Branding</span><span class="tag">LinkedIn</span><span class="tag">E-mail marketing</span></div></div>
+        </article>
+        <article class="case" id="caso-3" role="tabpanel" aria-labelledby="tab-3">
+          <div class="case__meta mono"><span>Evento · Aquisição</span><em>JR Consultoria · 2026</em></div>
+          <h3>Working Day: do conceito ao recorde de inscritos</h3>
+          <div class="case__grid">
+            <div class="case__blk"><h4>Contexto</h4><p>Evento que idealizei para apresentar a JR aos calouros da UFPR e atraí-los para o processo seletivo. Organizei as edições do 1º e do 2º semestre, ambas em parceria com a Red Bull.</p></div>
+            <div class="case__blk"><h4>O que eu fiz</h4><ul><li>Conceito, cronograma e apresentações</li><li>Site, e-mail marketing e canal no WhatsApp</li><li>Divulgação no campus e tráfego pago</li></ul></div>
+            <div class="case__res"><div class="case__kpi">Recorde</div><div><h4>Resultado</h4><p>de público desde 2021 e recorde de inscritos no processo seletivo, na edição 2026.1.</p></div></div>
+          </div>
+          <div class="case__foot"><div class="tags"><span class="tag">Planejamento</span><span class="tag">Parcerias</span><span class="tag">Tráfego pago</span><span class="tag">Aquisição</span></div></div>
+        </article>
+        <article class="case" id="caso-4" role="tabpanel" aria-labelledby="tab-4">
+          <div class="case__meta mono"><span>Dados · Automação</span><em>em uso pelo time de marketing</em></div>
+          <h3>Relatórios automatizados de desempenho</h3>
+          <div class="case__grid">
+            <div class="case__blk"><h4>Contexto</h4><p>O relatório de desempenho dependia de coletar números à mão em várias plataformas, o que tomava horas toda semana.</p></div>
+            <div class="case__blk"><h4>O que eu fiz</h4><ul><li>Fluxos em n8n coletam LinkedIn Ads, Instagram, GA4 e Search Console</li><li>Scripts em Python, feitos com Claude Code, consolidam os dados</li><li>Planilhas alimentam um painel no Looker Studio que o time consulta</li></ul></div>
+            <div class="case__res"><div class="case__kpi">3–5 h</div><div><h4>Resultado</h4><p>economizadas por semana, uma estimativa de 150 a 250 horas por ano devolvidas para análise e decisão.</p></div></div>
+          </div>
+          <div class="case__foot"><div class="tags"><span class="tag">n8n</span><span class="tag">Python</span><span class="tag">Looker Studio</span><span class="tag">Claude Code</span></div></div>
+        </article>
+        <article class="case" id="caso-5" role="tabpanel" aria-labelledby="tab-5">
+          <div class="case__meta mono"><span>IA · Produto · App</span><em>no ar</em></div>
+          <h3>Business English: um Duolingo de negócios</h3>
+          <div class="case__grid">
+            <div class="case__blk"><h4>Contexto</h4><p>Apps de idioma ensinam inglês genérico. Faltava uma trilha gratuita e divertida para reuniões, e-mails, vendas e pitch, que dissesse o que estudar hoje.</p></div>
+            <div class="case__blk"><h4>O que eu fiz</h4><ul><li>Avaliação inicial adaptativa e plano de estudos por área de uso</li><li>78 lições do A1 ao C2, 11 conversas guiadas, escuta, fala e pronúncia</li><li>Relatório semanal e plano que se reajusta com o desempenho</li><li>Conta na nuvem e instalável no celular</li></ul></div>
+            <div class="case__res"><div class="case__kpi">78</div><div><h4>Resultado</h4><p>lições, do A1 ao C2, com plano que se ajusta toda semana. Em produção e sem custo de operação.</p></div></div>
+          <div class="case__blk case__key"><h4>Decisão-chave</h4><p>Sem API paga: custo zero para usar e para manter.</p></div>
+          </div>
+          <div class="case__foot"><div class="tags"><span class="tag">JavaScript</span><span class="tag">PWA</span><span class="tag">Netlify</span><span class="tag">Claude Code</span></div><a class="ulink" href="https://zingy-custard-e9831e.netlify.app" target="_blank" rel="noopener">Abrir o app ↗</a></div>
+        </article>
+        <article class="case" id="caso-6" role="tabpanel" aria-labelledby="tab-6">
+          <div class="case__meta mono"><span>IA · Automação · Vídeo</span><em>em uso</em></div>
+          <h3>ResolveAgent: edita vídeos dentro do DaVinci Resolve</h3>
+          <div class="case__grid">
+            <div class="case__blk"><h4>Contexto</h4><p>Editar vídeo consome tempo em tarefas repetitivas na timeline, e ferramentas "mágicas" tiram o controle do editor.</p></div>
+            <div class="case__blk"><h4>O que eu fiz</h4><ul><li>Agente criado com Claude Code que opera o DaVinci Resolve Studio pela API Python</li><li>Corta no beat, remove silêncios, legenda em pt-BR com Whisper e cria motion em Remotion</li><li>Trabalha por etapas: plano, backup, checkpoint e aprovação do editor</li></ul></div>
+            <div class="case__res"><div class="case__kpi">14</div><div><h4>Resultado</h4><p>skills e 22 receitas de efeitos, em uso por mim e pelos consultores de marketing.</p></div></div>
+          </div>
+          <div class="case__foot"><div class="tags"><span class="tag">Claude Code</span><span class="tag">Python</span><span class="tag">Whisper</span><span class="tag">Remotion</span></div><a class="ulink" href="https://github.com/ricardogasparelo/resolve-agent" target="_blank" rel="noopener">Ver no GitHub ↗</a></div>
+        </article>
+      </div>
     </div>
   </div>
 </section>
@@ -873,7 +1057,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <section id="projetos">
   <div class="wrap work__head">
     <div>
-      <div class="label mono"><span data-scramble>02 — Projetos em destaque</span></div>
+      <div class="label mono"><span data-scramble>03 — Projetos em destaque</span></div>
       <h2 class="h2"><span class="line-mask"><span class="split-up" data-split data-reveal-split>Trabalho</span></span><span class="line-mask"><span class="split-up serif it" data-split data-reveal-split style="--d:.15s">selecionado</span></span></h2>
     </div>
     <p data-reveal>Seis projetos que mostram como eu penso: entender o problema, estruturar o processo e entregar algo que funciona. Role para navegar.</p>
@@ -1030,7 +1214,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
             <p>Duas frentes que conduzo como gerente de marketing, as duas já em uso: o rodízio de leads e a cadência humanizada.</p>
             <ul>
               <li>Em uso desde 20/11: cada lead vai para um consultor, em sequência, e o gerente é avisado</li>
-              <li>Cadência em uso: lembra o consultor e repassa o lead; diagnósticas marcadas +40%</li>
+              <li>Cadência em uso: lembra o consultor e repassa o lead; +40% de diagnósticas (14/11 a 30/11)</li>
               <li>A mensagem é da pessoa: mais humano e desenvolve o time</li>
             </ul>
             <div class="tags"><span class="tag">Automação</span><span class="tag">Gestão comercial</span><span class="tag">Cadência</span><span class="tag">Pessoas</span></div>
@@ -1057,7 +1241,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
                   <div class="lf__step"><small>Próximo passo</small><b>Ritmo conforme o lead</b>lead quente tem prazo menor</div>
                   <div class="lf__note">fluxo ilustrativo · sem dados reais</div>
                 </div>
-                <div class="lf__res"><b>+40%</b><span>de diagnósticas marcadas desde que a cadência entrou em uso</span></div>
+                <div class="lf__res"><b>+40%</b><span>de diagnósticas marcadas na quinzena de 14/11 a 30/11</span></div>
               </div>
             </div>
           </div>
@@ -1132,7 +1316,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   <div class="wrap">
     <div class="lab__head">
       <div>
-        <div class="label mono"><span data-scramble>03 — IA na prática</span></div>
+        <div class="label mono"><span data-scramble>04 — IA na prática</span></div>
         <h2 class="h2"><span class="line-mask"><span class="split-up" data-split data-reveal-split>Do prompt</span></span><span class="line-mask"><span class="split-up serif it" data-split data-reveal-split style="--d:.15s">à produção</span></span></h2>
       </div>
       <p data-reveal>Cinco níveis de uso de IA, do dia a dia a soluções que outras pessoas usam, com o que eu já construí em cada um.</p>
@@ -1260,7 +1444,7 @@ Regra: se a solução nativa leva 10 s de clique dele e a sua leva 10 min de có
             <div class="prod__row" role="row"><span role="cell"><i class="dot"></i>ResolveAgent</span><span role="cell">Eu e os consultores de marketing</span><span role="cell">Edição por etapas com aprovação; <b>14 skills</b></span></div>
             <div class="prod__row" role="row"><span role="cell"><i class="dot"></i>Skill de pauta do blog</span><span role="cell">Consultores que assumiram o marketing</span><span role="cell">Pauta em <b>6 categorias</b> sem pesquisa manual</span></div>
             <div class="prod__row" role="row"><span role="cell"><i class="dot"></i>Fluxos de conteúdo com IA</span><span role="cell">Time de marketing da JR</span><span role="cell">Newsletter <b>semanal</b> e landing pages mantidas após o repasse da área</span></div>
-            <div class="prod__row" role="row"><span role="cell"><i class="dot"></i>Rodízio e cadência de leads</span><span role="cell">Consultores e gerente da JR</span><span role="cell">Lead com <b>dono na hora</b>; <b>+40%</b> de diagnósticas marcadas</span></div>
+            <div class="prod__row" role="row"><span role="cell"><i class="dot"></i>Rodízio e cadência de leads</span><span role="cell">Consultores e gerente da JR</span><span role="cell">Lead com <b>dono na hora</b>; <b>+40%</b> de diagnósticas marcadas (quinzena de 14/11 a 30/11)</span></div>
             <div class="prod__row" role="row"><span role="cell"><i class="dot"></i>Skill editor de vídeo</span><span role="cell">Perfil Papo de Fundador</span><span role="cell">Entrevistas editadas com <b>conferência automática</b></span></div>
             <div class="prod__row" role="row"><span role="cell"><i class="dot"></i>App Business English</span><span role="cell">Aberto ao público na web</span><span role="cell"><b>78 lições</b> e plano que se adapta</span></div>
           </div>
@@ -1277,7 +1461,7 @@ Regra: se a solução nativa leva 10 s de clique dele e a sua leva 10 min de có
   <div class="wrap">
     <div class="more__head">
       <div>
-        <div class="label mono"><span data-scramble>04 — Laboratório de IA</span></div>
+        <div class="label mono"><span data-scramble>05 — Laboratório de IA</span></div>
         <h2 class="h2"><span class="line-mask"><span class="split-up" data-split data-reveal-split>Tudo que eu</span></span><span class="line-mask"><span class="split-up serif it" data-split data-reveal-split style="--d:.15s">construí com IA</span></span></h2>
       </div>
       <p class="lab2__intro" data-reveal>Cada projeto tem uma vitrine no <a class="ulink" style="font-size:inherit" href="https://github.com/ricardogasparelo" target="_blank" rel="noopener">GitHub</a> com o problema, a solução e a arquitetura. O código fica privado: peça uma demonstração.</p>
@@ -1342,7 +1526,7 @@ Regra: se a solução nativa leva 10 s de clique dele e a sua leva 10 min de có
       <article class="lab2__card" data-reveal style="--d:0.08s">
         <div class="lab2__top mono"><span>Gestão · Pessoas</span><span class="lab2__st">● em uso</span></div>
         <h4>Cadência humanizada</h4>
-        <p>Fluxo que avisa o consultor na hora de falar com o lead, repassa o lead se ninguém assumir e ajusta o ritmo à necessidade. A mensagem é da pessoa. Diagnósticas marcadas: +40%.</p>
+        <p>Fluxo que avisa o consultor na hora de falar com o lead, repassa o lead se ninguém assumir e ajusta o ritmo à necessidade. A mensagem é da pessoa. Diagnósticas marcadas: +40% na quinzena de 14/11 a 30/11.</p>
         <span class="mono lab2__stack">Automação · Cadência · Desenvolvimento de pessoas</span>
         <div class="lab2__links"><a href="https://github.com/ricardogasparelo/automacao-leads-jr" target="_blank" rel="noopener">GitHub ↗</a></div>
       </article>
@@ -1376,7 +1560,7 @@ Regra: se a solução nativa leva 10 s de clique dele e a sua leva 10 min de có
   <div class="wrap">
     <div class="more__head">
       <div>
-        <div class="label mono"><span data-scramble>05 — Mais projetos</span></div>
+        <div class="label mono"><span data-scramble>06 — Mais projetos</span></div>
         <h2 class="h2"><span class="line-mask"><span class="split-up" data-split data-reveal-split>Outras</span></span><span class="line-mask"><span class="split-up serif it" data-split data-reveal-split style="--d:.15s">frentes</span></span></h2>
       </div>
       <div class="filters" role="group" aria-label="Filtrar projetos">
@@ -1437,9 +1621,60 @@ Regra: se a solução nativa leva 10 s de clique dele e a sua leva 10 min de có
 </section>
 
 <!-- SKILLS -->
+<!-- MÉTODO -->
+<section class="sec" id="metodo" style="padding-top:0">
+  <div class="wrap">
+    <div class="cases__head">
+      <div>
+        <div class="label mono"><span data-scramble>07 — Como eu trabalho</span></div>
+        <h2 class="h2"><span class="line-mask"><span class="split-up" data-split data-reveal-split>Seis princípios</span></span><span class="line-mask"><span class="split-up serif it" data-split data-reveal-split style="--d:.15s">com evidência</span></span></h2>
+      </div>
+      <p data-reveal>Não são frases de efeito: cada princípio vem de algo que eu construí e aprendi na prática, e aponta para onde dá para conferir.</p>
+    </div>
+    <div class="way__grid">
+      <article class="way__card" data-reveal>
+        <div class="way__n">01</div>
+        <h4>Aprovo antes de produzir</h4>
+        <p>Mudar um roteiro custa segundos; mudar um vídeo pronto custa horas.</p>
+        <span class="mono way__ev">Evidência: as skills de vídeo têm 3 paradas de aprovação antes de gravar.</span>
+      </article>
+      <article class="way__card" data-reveal style="--d:0.08s">
+        <div class="way__n">02</div>
+        <h4>Confiro com olho humano</h4>
+        <p>O teste automático confere o que eu pensei em medir. Olhar confere o resto.</p>
+        <span class="mono way__ev">Evidência: toda entrega de vídeo passa por checagem automática e revisão dos quadros.</span>
+      </article>
+      <article class="way__card" data-reveal style="--d:0.16s">
+        <div class="way__n">03</div>
+        <h4>Automatizo o processo, não a relação</h4>
+        <p>A máquina cuida de quem, quando e para quem avisar. A conversa é da pessoa.</p>
+        <span class="mono way__ev">Evidência: rodízio e cadência de leads na JR.</span>
+      </article>
+      <article class="way__card" data-reveal>
+        <div class="way__n">04</div>
+        <h4>Custo zero quando dá</h4>
+        <p>Soluções que qualquer pessoa consegue manter, sem assinatura.</p>
+        <span class="mono way__ev">Evidência: Business English e Boa fala rodam sem API paga.</span>
+      </article>
+      <article class="way__card" data-reveal style="--d:0.08s">
+        <div class="way__n">05</div>
+        <h4>Documento enquanto faço</h4>
+        <p>O manual do processo é metade do ganho: o que funcionou, o que quebrou, o que descartei.</p>
+        <span class="mono way__ev">Evidência: cada skill tem manual e uma vitrine pública no GitHub.</span>
+      </article>
+      <article class="way__card" data-reveal style="--d:0.16s">
+        <div class="way__n">06</div>
+        <h4>Só afirmo o que medi</h4>
+        <p>Resultado sem medição é opinião, e opinião não vira número no portfólio.</p>
+        <span class="mono way__ev">Evidência: os outros indicadores dos leads ainda estão em registro; só divulgo o que já medi.</span>
+      </article>
+    </div>
+  </div>
+</section>
+
 <section class="sec" id="competencias" style="padding-top:0">
   <div class="wrap">
-    <div class="label mono"><span data-scramble>06 — Competências</span></div>
+    <div class="label mono"><span data-scramble>08 — Competências</span></div>
     <h2 class="h2"><span class="line-mask"><span class="split-up" data-split data-reveal-split>O que eu</span></span><span class="line-mask"><span class="split-up serif it" data-split data-reveal-split style="--d:.15s">levo para o time</span></span></h2>
 
     <div class="skills" role="tablist" aria-label="Competências">
@@ -1478,7 +1713,7 @@ Regra: se a solução nativa leva 10 s de clique dele e a sua leva 10 min de có
 <!-- TOOLS -->
 <section class="sec" id="ferramentas" style="padding-top:0">
   <div class="wrap">
-    <div class="label mono"><span data-scramble>07 — Ferramentas</span></div>
+    <div class="label mono"><span data-scramble>09 — Ferramentas</span></div>
     <div class="tools">
       <div class="trow" data-reveal="fade"><h3><small>A</small>Dados e análise</h3><div class="tpills" data-pills="Python (Colab)|Excel|Google Sheets|Looker Studio|Google Analytics 4|Search Console"></div></div>
       <div class="trow" data-reveal="fade"><h3><small>B</small>IA e automação</h3><div class="tpills" data-pills="Claude Code|Claude Skills|Agentes de IA|Claude Cowork|n8n|ChatGPT|Engenharia de prompts"></div></div>
@@ -1492,7 +1727,7 @@ Regra: se a solução nativa leva 10 s de clique dele e a sua leva 10 min de có
 <!-- TIMELINE -->
 <section class="sec" id="trajetoria" style="padding-top:0">
   <div class="wrap">
-    <div class="label mono"><span data-scramble>08 — Trajetória</span></div>
+    <div class="label mono"><span data-scramble>10 — Trajetória</span></div>
     <h2 class="h2"><span class="line-mask"><span class="split-up" data-split data-reveal-split>Até</span></span><span class="line-mask"><span class="split-up serif it" data-split data-reveal-split style="--d:.15s">aqui</span></span></h2>
     <div class="tline">
       <div class="tline__rail"><i data-rail></i></div>
@@ -1501,7 +1736,7 @@ Regra: se a solução nativa leva 10 s de clique dele e a sua leva 10 min de có
       <div class="titem"><span class="mono">2026.1</span><div><h3>Working Day com público recorde</h3><p>Evento de lançamento do processo seletivo, em parceria com a Red Bull, com o maior público desde 2021.</p></div></div>
       <div class="titem"><span class="mono">2026</span><div><h3>Trajetória: 30 parceiros</h3><p>A maior edição da feira em parceiros e a feira de carreiras universitária com mais congressistas inscritos do Sul.</p></div></div>
       <div class="titem"><span class="mono">2026</span><div><h3>Automação e IA</h3><p>Relatórios automatizados com n8n, Python e Looker Studio (3 a 5 h economizadas por semana), o ResolveAgent e a skill de pauta, em uso pelo time de marketing.</p></div></div>
-      <div class="titem"><span class="mono">2026</span><div><h3>Leads com dono e cadência humanizada</h3><p>Pus em uso o rodízio automático de leads entre os consultores, com aviso ao gerente, e a cadência que lembra o consultor de falar com o lead na hora certa: mais humano e com foco em desenvolver o time. As diagnósticas marcadas aumentaram 40%.</p></div></div>
+      <div class="titem"><span class="mono">2026</span><div><h3>Leads com dono e cadência humanizada</h3><p>Pus em uso o rodízio automático de leads entre os consultores, com aviso ao gerente, e a cadência que lembra o consultor de falar com o lead na hora certa: mais humano e com foco em desenvolver o time. Na quinzena de 14/11 a 30/11, as diagnósticas marcadas aumentaram 40%.</p></div></div>
       <div class="titem"><span class="mono">Nov 2026</span><div><h3>App e skills de vídeo com IA</h3><p>Coloquei no ar o Business English e o Boa fala (apps no estilo do Duolingo, de inglês para negócios e de oratória), criei skills que levam da ideia ao Reels editado e automações de conteúdo e de postagem. Parte do que construí é confidencial; o restante está documentado no GitHub.</p></div></div>
       <div class="titem"><span class="mono">Agora</span><div><h3>Próximo capítulo</h3><p>Graduação em Administração na UFPR e aberto a oportunidades em gestão, projetos, dados, comercial e marketing.</p></div></div>
     </div>
@@ -1511,7 +1746,7 @@ Regra: se a solução nativa leva 10 s de clique dele e a sua leva 10 min de có
 <!-- CONTACT -->
 <section class="contact" id="contato">
   <div class="wrap">
-    <div class="label mono"><span data-scramble>09 — Contato</span></div>
+    <div class="label mono"><span data-scramble>11 — Contato</span></div>
     <h2 class="contact__big"><span class="line-mask"><span class="split-up wavey" data-split data-reveal-split>Vamos</span></span><span class="line-mask"><span class="split-up serif it wavey" data-split data-reveal-split style="--d:.15s">conversar?</span></span></h2>
     <div class="contact__row">
       <div>
@@ -1536,7 +1771,7 @@ Regra: se a solução nativa leva 10 s de clique dele e a sua leva 10 min de có
 <footer>
   <div class="wrap mono">
     <span>© <span data-year>2026</span> Ricardo Friedrich Gasparelo</span>
-    <span>HTML, CSS e JavaScript puros · sem frameworks</span>
+    <span class="footer__links"><a href="https://github.com/ricardogasparelo" target="_blank" rel="noopener">GitHub ↗</a><a href="https://www.linkedin.com/in/ricardo-gasparelo-212381380/" target="_blank" rel="noopener">LinkedIn ↗</a><a href="mailto:ricardogasparelo@gmail.com">E-mail</a></span>
     <a href="#topo" class="to-top">Voltar ao topo ↑</a>
   </div>
 </footer>
@@ -2051,6 +2286,29 @@ Regra: se a solução nativa leva 10 s de clique dele e a sua leva 10 min de có
   /* ---------- console hello ---------- */
   console.log('%cOi! 👋', 'font:600 22px system-ui;color:#d7ff3a;background:#0a0a0b;padding:6px 12px;border-radius:6px');
   console.log('%cPortfólio de Ricardo Gasparelo — HTML, CSS e JavaScript puros, sem frameworks.\nShader WebGL, animações guiadas por scroll, FLIP e Web Animations API.\nricardogasparelo@gmail.com', 'font:13px ui-monospace,monospace;color:#c9c5bd');
+})();
+</script>
+
+<script>
+(function(){
+  var tabs=[].slice.call(document.querySelectorAll('.cases__tab')),panels=[].slice.call(document.querySelectorAll('.case'));
+  if(!tabs.length||tabs.length!==panels.length)return;
+  function sel(i,focus){
+    tabs.forEach(function(t,k){var on=k===i;t.setAttribute('aria-selected',on?'true':'false');t.tabIndex=on?0:-1;});
+    panels.forEach(function(p,k){var on=k===i;p.classList.toggle('is-on',on);p.hidden=!on;});
+    if(focus)tabs[i].focus();
+  }
+  tabs.forEach(function(t,i){
+    t.addEventListener('click',function(){sel(i);});
+    t.addEventListener('keydown',function(e){
+      var n=tabs.length;
+      if(e.key==='ArrowDown'||e.key==='ArrowRight'){e.preventDefault();sel((i+1)%n,true);}
+      else if(e.key==='ArrowUp'||e.key==='ArrowLeft'){e.preventDefault();sel((i-1+n)%n,true);}
+      else if(e.key==='Home'){e.preventDefault();sel(0,true);}
+      else if(e.key==='End'){e.preventDefault();sel(n-1,true);}
+    });
+  });
+  sel(0);
 })();
 </script>
 </body>
