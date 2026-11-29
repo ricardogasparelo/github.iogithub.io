@@ -418,6 +418,19 @@ section{position:relative}
 .tix__note{position:absolute;left:0;bottom:0;color:var(--muted)}
 
 
+
+/* --- leads: distribuição e cadência --- */
+.lf{flex:1;display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:14px;min-height:0;overflow:hidden}
+@media (max-width:640px){.lf{grid-template-columns:1fr}}
+.lf__col{display:flex;flex-direction:column;gap:8px;min-width:0}
+.lf__h{color:var(--accent);font-size:10.5px;margin:0 0 2px}
+.lf__step{border:1px solid var(--line);border-radius:12px;padding:10px 12px;background:#121216;display:flex;flex-direction:column;gap:3px;font-family:var(--sans);font-size:12.5px;color:var(--ink-2);line-height:1.35}
+.lf__step b{color:var(--ink);font-weight:500}
+.lf__step small{font-family:var(--mono);font-size:10px;letter-spacing:.04em;text-transform:uppercase;color:var(--muted)}
+.lf__step--hot{border-color:rgba(215,255,58,.45)}
+.lf__arrow{align-self:center;color:var(--muted);font-family:var(--mono);font-size:12px;line-height:1}
+.lf__note{margin-top:auto;font-family:var(--mono);font-size:10.5px;color:var(--muted)}
+
 /* =========================================================
    BUSINESS ENGLISH PANEL + LABORATÓRIO DE IA
    ========================================================= */
@@ -836,7 +849,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
         </div>
       </aside>
       <div>
-        <p class="about__text" data-words>Gosto de problemas que cruzam áreas. Na JR Consultoria lidero o marketing, organizo processos entre times e coloco *dados* no centro das decisões. Quando uma tarefa se repete, eu *automatizo:* com Claude Code, n8n e Python criei relatórios que se atualizam sozinhos, um agente que edita vídeos dentro do DaVinci Resolve, skills que transformam uma ideia em Reels pronto e um *app* de inglês no estilo do Duolingo. Antes disso, *empreendi* em e-commerce, e hoje levo essa visão de negócio para eventos, parcerias e vendas.</p>
+        <p class="about__text" data-words>Gosto de problemas que cruzam áreas. Na JR Consultoria lidero o marketing, organizo processos entre times e coloco *dados* no centro das decisões. Quando uma tarefa se repete, eu *automatizo:* com Claude Code, n8n e Python criei relatórios que se atualizam sozinhos, uma distribuição automática de leads e uma cadência que mantém o contato humano, um agente que edita vídeos dentro do DaVinci Resolve, skills que transformam uma ideia em Reels pronto e um *app* de inglês no estilo do Duolingo. Antes disso, *empreendi* em e-commerce, e hoje levo essa visão de negócio para eventos, parcerias e vendas.</p>
         <div class="about__facts">
           <div class="fact" data-reveal style="--d:0s"><span class="mono">Hoje</span>Gerente de Marketing, JR Consultoria</div>
           <div class="fact" data-reveal style="--d:.1s"><span class="mono">Formação</span>Administração, UFPR (em andamento)</div>
@@ -861,7 +874,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
       <div class="label mono"><span data-scramble>02 — Projetos em destaque</span></div>
       <h2 class="h2"><span class="line-mask"><span class="split-up" data-split data-reveal-split>Trabalho</span></span><span class="line-mask"><span class="split-up serif it" data-split data-reveal-split style="--d:.15s">selecionado</span></span></h2>
     </div>
-    <p data-reveal>Cinco projetos que mostram como eu penso: entender o problema, estruturar o processo e entregar algo que funciona. Role para navegar.</p>
+    <p data-reveal>Seis projetos que mostram como eu penso: entender o problema, estruturar o processo e entregar algo que funciona. Role para navegar.</p>
   </div>
 
   <div class="hscroll">
@@ -871,7 +884,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
         <!-- PANEL 1 -->
         <article class="panel" style="--glow:rgba(123,92,255,.28)" data-cursor="Role">
           <div class="panel__text">
-            <div class="panel__idx mono"><span>01 / 05</span><span>2026</span></div>
+            <div class="panel__idx mono"><span>01 / 06</span><span>2026</span></div>
             <div class="panel__cat mono">IA · Automação · Vídeo</div>
             <h3>ResolveAgent<br><span class="serif it">edita vídeos sozinho</span></h3>
             <p>Agente criado com o Claude Code que opera o DaVinci Resolve Studio pela API Python. O editor pede em linguagem natural e o agente planeja, executa e mostra cada etapa para aprovação.</p>
@@ -919,7 +932,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
         <!-- PANEL: BUSINESS ENGLISH -->
         <article class="panel" style="--glow:rgba(77,141,255,.30)" data-cursor="Role">
           <div class="panel__text">
-            <div class="panel__idx mono"><span>02 / 05</span><span>2026</span></div>
+            <div class="panel__idx mono"><span>02 / 06</span><span>2026</span></div>
             <div class="panel__cat mono">IA · Produto · App</div>
             <h3>Business English<br><span class="serif it">um Duolingo de negócios</span></h3>
             <p>App que eu criei com o Claude Code para aprender inglês de reuniões, e-mails, vendas e pitch. Uma avaliação inicial monta o plano de estudos, que se ajusta sozinho toda semana.</p>
@@ -944,7 +957,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
         <!-- PANEL 2 -->
         <article class="panel" style="--glow:rgba(215,255,58,.16)" data-cursor="Role">
           <div class="panel__text">
-            <div class="panel__idx mono"><span>03 / 05</span><span>2026</span></div>
+            <div class="panel__idx mono"><span>03 / 06</span><span>2026</span></div>
             <div class="panel__cat mono">Dados · Automação</div>
             <h3>Relatórios que<br><span class="serif it">se montam sozinhos</span></h3>
             <p>Pipeline que tira a coleta manual da rotina e entrega a leitura do desempenho de todos os canais em um só lugar, com recomendações para a próxima decisão.</p>
@@ -1006,10 +1019,51 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
           </div>
         </article>
 
+        <!-- PANEL: LEADS JR -->
+        <article class="panel" style="--glow:rgba(40,200,170,.22)" data-cursor="Role">
+          <div class="panel__text">
+            <div class="panel__idx mono"><span>04 / 06</span><span>JR Consultoria · 2026</span></div>
+            <div class="panel__cat mono">Gestão · Automação · Vendas</div>
+            <h3>Leads com dono<br><span class="serif it">e cadência humana</span></h3>
+            <p>Duas automações que implantei como gerente de marketing: cada lead novo ganha um responsável na hora, e a cadência avisa o consultor quando falar com ele, para a conversa seguir humana.</p>
+            <ul>
+              <li>Distribui o lead entre os consultores e avisa o gerente de quem chegou e para quem foi</li>
+              <li>Cadência automática que notifica o consultor para enviar a mensagem, conforme a necessidade do lead</li>
+              <li>A conversa fica com a pessoa: mais humanizada e ainda desenvolve os membros</li>
+            </ul>
+            <div class="tags"><span class="tag">Automação</span><span class="tag">Gestão comercial</span><span class="tag">Distribuição de leads</span><span class="tag">Cadência</span><span class="tag">Desenvolvimento de pessoas</span></div>
+            <div class="panel__links"><a class="ulink" href="https://github.com/ricardogasparelo/automacao-leads-jr" target="_blank" rel="noopener">Ver no GitHub ↗</a></div>
+          </div>
+          <div class="panel__vis">
+            <div class="mock">
+              <div class="mock__bar"><i></i><i></i><i></i><span>fluxo de leads — JR Consultoria</span><em>● ativo</em></div>
+              <div class="lf">
+                <div class="lf__col">
+                  <div class="lf__h mono">1 · Distribuição</div>
+                  <div class="lf__step"><small>Entrada</small><b>Lead novo chega</b></div>
+                  <div class="lf__arrow" aria-hidden="true">↓</div>
+                  <div class="lf__step lf__step--hot"><small>Destino</small><b>Distribuído a um consultor</b>cada lead já nasce com dono</div>
+                  <div class="lf__arrow" aria-hidden="true">↓</div>
+                  <div class="lf__step"><small>Aviso ao gerente</small><b>"Lead chegou" + para quem foi</b>visibilidade sem pedir relatório</div>
+                </div>
+                <div class="lf__col">
+                  <div class="lf__h mono">2 · Cadência</div>
+                  <div class="lf__step"><small>Quando for a hora</small><b>Aviso ao consultor</b>"Hora de enviar a mensagem ao lead"</div>
+                  <div class="lf__arrow" aria-hidden="true">↓</div>
+                  <div class="lf__step lf__step--hot"><small>Humanizado</small><b>O consultor escreve</b>conversa de pessoa para pessoa</div>
+                  <div class="lf__arrow" aria-hidden="true">↓</div>
+                  <div class="lf__step"><small>Próximo passo</small><b>Conforme a necessidade</b>o time pratica e se desenvolve</div>
+                  <div class="lf__note">ilustrativo · sem dados reais</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
         <!-- PANEL 3 -->
         <article class="panel" style="--glow:rgba(61,107,255,.28)" data-cursor="Role">
           <div class="panel__text">
-            <div class="panel__idx mono"><span>04 / 05</span><span>JR Consultoria · 2026</span></div>
+            <div class="panel__idx mono"><span>05 / 06</span><span>JR Consultoria · 2026</span></div>
             <div class="panel__cat mono">Gestão de evento · Parcerias</div>
             <h3>Trajetória<br><span class="serif it">feira de carreiras</span></h3>
             <p>Feira que conecta grandes empresas a estudantes da UFPR, com vagas de estágio e trainee e palestras dadas pelos recrutadores das empresas. Fui responsável pela comunicação de ponta a ponta.</p>
@@ -1037,7 +1091,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
         <!-- PANEL 4 -->
         <article class="panel" style="--glow:rgba(255,106,61,.22)" data-cursor="Role">
           <div class="panel__text">
-            <div class="panel__idx mono"><span>05 / 05</span><span>JR Consultoria · 2026</span></div>
+            <div class="panel__idx mono"><span>06 / 06</span><span>JR Consultoria · 2026</span></div>
             <div class="panel__cat mono">Evento · Aquisição</div>
             <h3>Working Day<br><span class="serif it">com a Red Bull</span></h3>
             <p>Evento que idealizei para apresentar a JR aos calouros da UFPR e atraí-los para o processo seletivo. Organizei as edições do 1º e do 2º semestre, ambas em parceria com a Red Bull.</p>
@@ -1065,7 +1119,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
         </article>
 
       </div>
-      <div class="hprog mono"><span class="hprog__n" data-hprog-n>01</span><span class="hprog__bar"><i data-hprog></i></span><span>05</span></div>
+      <div class="hprog mono"><span class="hprog__n" data-hprog-n>01</span><span class="hprog__bar"><i data-hprog></i></span><span>06</span></div>
     </div>
   </div>
 </section>
@@ -1203,6 +1257,7 @@ Regra: se a solução nativa leva 10 s de clique dele e a sua leva 10 min de có
             <div class="prod__row" role="row"><span role="cell"><i class="dot"></i>ResolveAgent</span><span role="cell">Eu e os consultores de marketing</span><span role="cell">Edição por etapas com aprovação; <b>14 skills</b></span></div>
             <div class="prod__row" role="row"><span role="cell"><i class="dot"></i>Skill de pauta do blog</span><span role="cell">Consultores que assumiram o marketing</span><span role="cell">Pauta em <b>6 categorias</b> sem pesquisa manual</span></div>
             <div class="prod__row" role="row"><span role="cell"><i class="dot"></i>Fluxos de conteúdo com IA</span><span role="cell">Time de marketing da JR</span><span role="cell">Newsletter <b>semanal</b> e landing pages mantidas após o repasse da área</span></div>
+            <div class="prod__row" role="row"><span role="cell"><i class="dot"></i>Distribuição de leads e cadência</span><span role="cell">Consultores e gerente da JR</span><span role="cell">Todo lead com <b>dono</b> e aviso na hora; cadência que <b>desenvolve o time</b></span></div>
             <div class="prod__row" role="row"><span role="cell"><i class="dot"></i>Skill editor de vídeo</span><span role="cell">Perfil Papo de Fundador</span><span role="cell">Entrevistas editadas com <b>conferência automática</b></span></div>
             <div class="prod__row" role="row"><span role="cell"><i class="dot"></i>App Business English</span><span role="cell">Aberto ao público na web</span><span role="cell"><b>78 lições</b> e plano que se adapta</span></div>
           </div>
@@ -1273,6 +1328,20 @@ Regra: se a solução nativa leva 10 s de clique dele e a sua leva 10 min de có
         <p>Vídeos 100% animados a partir da narração: 49 blocos visuais, 19 temas, legenda palavra a palavra e conferência automática.</p>
         <span class="mono lab2__stack">Claude Code · Remotion · TypeScript · FFmpeg</span>
         <div class="lab2__links"><a href="https://github.com/ricardogasparelo/skill-video-ia" target="_blank" rel="noopener">GitHub ↗</a></div>
+      </article>
+      <article class="lab2__card" data-reveal>
+        <div class="lab2__top mono"><span>Gestão · Automação</span><span class="lab2__st">● em uso</span></div>
+        <h4>Distribuição de leads</h4>
+        <p>Cada lead novo é distribuído a um consultor e o gerente é avisado de quem chegou e para quem foi, sem planilha nem cobrança.</p>
+        <span class="mono lab2__stack">Automação · Gestão comercial · JR Consultoria</span>
+        <div class="lab2__links"><a href="https://github.com/ricardogasparelo/automacao-leads-jr" target="_blank" rel="noopener">GitHub ↗</a></div>
+      </article>
+      <article class="lab2__card" data-reveal style="--d:0.08s">
+        <div class="lab2__top mono"><span>Gestão · Pessoas</span><span class="lab2__st">● em uso</span></div>
+        <h4>Cadência humanizada</h4>
+        <p>Fluxo automático que avisa o consultor na hora de falar com o lead, conforme a necessidade. A mensagem é da pessoa, e o time se desenvolve.</p>
+        <span class="mono lab2__stack">Automação · Cadência · Desenvolvimento de pessoas</span>
+        <div class="lab2__links"><a href="https://github.com/ricardogasparelo/automacao-leads-jr" target="_blank" rel="noopener">GitHub ↗</a></div>
       </article>
       <article class="lab2__card" data-reveal>
         <div class="lab2__top mono"><span>Automação · Dados</span><span class="lab2__st">● em uso</span></div>
@@ -1429,6 +1498,7 @@ Regra: se a solução nativa leva 10 s de clique dele e a sua leva 10 min de có
       <div class="titem"><span class="mono">2026.1</span><div><h3>Working Day com público recorde</h3><p>Evento de lançamento do processo seletivo, em parceria com a Red Bull, com o maior público desde 2021.</p></div></div>
       <div class="titem"><span class="mono">2026</span><div><h3>Trajetória: 30 parceiros</h3><p>A maior edição da feira em parceiros e a feira de carreiras universitária com mais congressistas inscritos do Sul.</p></div></div>
       <div class="titem"><span class="mono">2026</span><div><h3>Automação e IA</h3><p>Relatórios automatizados com n8n, Python e Looker Studio (3 a 5 h economizadas por semana), o ResolveAgent e a skill de pauta, em uso pelo time de marketing.</p></div></div>
+      <div class="titem"><span class="mono">2026</span><div><h3>Leads com dono e cadência humanizada</h3><p>Implantei a distribuição automática de leads entre os consultores, com aviso ao gerente, e uma cadência que notifica o consultor para enviar a mensagem na hora certa: mais humano e com foco em desenvolver o time.</p></div></div>
       <div class="titem"><span class="mono">Nov 2026</span><div><h3>App e skills de vídeo com IA</h3><p>Coloquei no ar o Business English e o Boa fala (apps no estilo do Duolingo, de inglês para negócios e de oratória), criei skills que levam da ideia ao Reels editado e automações de conteúdo e de postagem. Parte do que construí é confidencial; o restante está documentado no GitHub.</p></div></div>
       <div class="titem"><span class="mono">Agora</span><div><h3>Próximo capítulo</h3><p>Graduação em Administração na UFPR e aberto a oportunidades em gestão, projetos, dados, comercial e marketing.</p></div></div>
     </div>
