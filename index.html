@@ -429,6 +429,8 @@ section{position:relative}
 .lf__step small{font-family:var(--mono);font-size:10px;letter-spacing:.04em;text-transform:uppercase;color:var(--muted)}
 .lf__step--hot{border-color:rgba(215,255,58,.45)}
 .lf__arrow{align-self:center;color:var(--muted);font-family:var(--mono);font-size:12px;line-height:1}
+.lf__res{grid-column:1/-1;display:flex;align-items:center;gap:12px;border:1px solid rgba(215,255,58,.45);border-radius:12px;padding:10px 14px;background:rgba(215,255,58,.06);font-family:var(--sans);font-size:12.5px;color:var(--ink-2)}
+.lf__res b{font-family:var(--serif);font-style:italic;font-weight:400;font-size:34px;line-height:1;color:var(--accent)}
 .lf__note{margin-top:auto;font-family:var(--mono);font-size:10.5px;color:var(--muted)}
 
 /* =========================================================
@@ -1025,10 +1027,10 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
             <div class="panel__idx mono"><span>04 / 06</span><span>JR Consultoria · 2026</span></div>
             <div class="panel__cat mono">Gestão · Automação · Vendas</div>
             <h3>Leads com dono<br><span class="serif it">e cadência humana</span></h3>
-            <p>Duas frentes que conduzo como gerente de marketing: o rodízio de leads já está em uso, e a cadência humanizada está em implantação.</p>
+            <p>Duas frentes que conduzo como gerente de marketing, as duas já em uso: o rodízio de leads e a cadência humanizada.</p>
             <ul>
               <li>Em uso desde 20/11: cada lead vai para um consultor, em sequência, e o gerente é avisado</li>
-              <li>Em implantação: lembra o consultor e repassa o lead se ninguém assumir</li>
+              <li>Cadência em uso: lembra o consultor e repassa o lead; diagnósticas marcadas +40%</li>
               <li>A mensagem é da pessoa: mais humano e desenvolve o time</li>
             </ul>
             <div class="tags"><span class="tag">Automação</span><span class="tag">Gestão comercial</span><span class="tag">Cadência</span><span class="tag">Pessoas</span></div>
@@ -1036,7 +1038,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
           </div>
           <div class="panel__vis">
             <div class="mock">
-              <div class="mock__bar"><i></i><i></i><i></i><span>fluxo de leads — JR Consultoria</span><em>● rodízio ativo</em></div>
+              <div class="mock__bar"><i></i><i></i><i></i><span>fluxo de leads — JR Consultoria</span><em>● em uso</em></div>
               <div class="lf">
                 <div class="lf__col">
                   <div class="lf__h mono">1 · Rodízio (em uso)</div>
@@ -1047,14 +1049,15 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
                   <div class="lf__step"><small>Aviso ao gerente</small><b>Dados do cliente + quem ficou</b>o gerente acompanha sem repassar na mão</div>
                 </div>
                 <div class="lf__col">
-                  <div class="lf__h mono">2 · Cadência (em implantação)</div>
+                  <div class="lf__h mono">2 · Cadência (em uso)</div>
                   <div class="lf__step"><small>Quando for a hora</small><b>Aviso ao consultor</b>lembrete se ele não assumir o lead</div>
                   <div class="lf__arrow" aria-hidden="true">↓</div>
                   <div class="lf__step lf__step--hot"><small>Humanizado</small><b>O consultor conversa</b>contexto do lead e mensagem sugerida</div>
                   <div class="lf__arrow" aria-hidden="true">↓</div>
                   <div class="lf__step"><small>Próximo passo</small><b>Ritmo conforme o lead</b>lead quente tem prazo menor</div>
-                  <div class="lf__note">ilustrativo · sem dados reais · cadência em desenho</div>
+                  <div class="lf__note">fluxo ilustrativo · sem dados reais</div>
                 </div>
+                <div class="lf__res"><b>+40%</b><span>de diagnósticas marcadas desde que a cadência entrou em uso</span></div>
               </div>
             </div>
           </div>
@@ -1257,7 +1260,7 @@ Regra: se a solução nativa leva 10 s de clique dele e a sua leva 10 min de có
             <div class="prod__row" role="row"><span role="cell"><i class="dot"></i>ResolveAgent</span><span role="cell">Eu e os consultores de marketing</span><span role="cell">Edição por etapas com aprovação; <b>14 skills</b></span></div>
             <div class="prod__row" role="row"><span role="cell"><i class="dot"></i>Skill de pauta do blog</span><span role="cell">Consultores que assumiram o marketing</span><span role="cell">Pauta em <b>6 categorias</b> sem pesquisa manual</span></div>
             <div class="prod__row" role="row"><span role="cell"><i class="dot"></i>Fluxos de conteúdo com IA</span><span role="cell">Time de marketing da JR</span><span role="cell">Newsletter <b>semanal</b> e landing pages mantidas após o repasse da área</span></div>
-            <div class="prod__row" role="row"><span role="cell"><i class="dot"></i>Rodízio de leads</span><span role="cell">Consultores e gerente da JR</span><span role="cell">Lead com <b>dono na hora</b> e gerente avisado, desde 20/11</span></div>
+            <div class="prod__row" role="row"><span role="cell"><i class="dot"></i>Rodízio e cadência de leads</span><span role="cell">Consultores e gerente da JR</span><span role="cell">Lead com <b>dono na hora</b>; <b>+40%</b> de diagnósticas marcadas</span></div>
             <div class="prod__row" role="row"><span role="cell"><i class="dot"></i>Skill editor de vídeo</span><span role="cell">Perfil Papo de Fundador</span><span role="cell">Entrevistas editadas com <b>conferência automática</b></span></div>
             <div class="prod__row" role="row"><span role="cell"><i class="dot"></i>App Business English</span><span role="cell">Aberto ao público na web</span><span role="cell"><b>78 lições</b> e plano que se adapta</span></div>
           </div>
@@ -1337,9 +1340,9 @@ Regra: se a solução nativa leva 10 s de clique dele e a sua leva 10 min de có
         <div class="lab2__links"><a href="https://github.com/ricardogasparelo/automacao-leads-jr" target="_blank" rel="noopener">GitHub ↗</a></div>
       </article>
       <article class="lab2__card" data-reveal style="--d:0.08s">
-        <div class="lab2__top mono"><span>Gestão · Pessoas</span><span class="lab2__st">● em implantação</span></div>
+        <div class="lab2__top mono"><span>Gestão · Pessoas</span><span class="lab2__st">● em uso</span></div>
         <h4>Cadência humanizada</h4>
-        <p>Fluxo desenhado para avisar o consultor na hora de falar com o lead, repassar o lead se ninguém assumir e ajustar o ritmo à necessidade. A mensagem é da pessoa, e o time se desenvolve.</p>
+        <p>Fluxo que avisa o consultor na hora de falar com o lead, repassa o lead se ninguém assumir e ajusta o ritmo à necessidade. A mensagem é da pessoa. Diagnósticas marcadas: +40%.</p>
         <span class="mono lab2__stack">Automação · Cadência · Desenvolvimento de pessoas</span>
         <div class="lab2__links"><a href="https://github.com/ricardogasparelo/automacao-leads-jr" target="_blank" rel="noopener">GitHub ↗</a></div>
       </article>
@@ -1498,7 +1501,7 @@ Regra: se a solução nativa leva 10 s de clique dele e a sua leva 10 min de có
       <div class="titem"><span class="mono">2026.1</span><div><h3>Working Day com público recorde</h3><p>Evento de lançamento do processo seletivo, em parceria com a Red Bull, com o maior público desde 2021.</p></div></div>
       <div class="titem"><span class="mono">2026</span><div><h3>Trajetória: 30 parceiros</h3><p>A maior edição da feira em parceiros e a feira de carreiras universitária com mais congressistas inscritos do Sul.</p></div></div>
       <div class="titem"><span class="mono">2026</span><div><h3>Automação e IA</h3><p>Relatórios automatizados com n8n, Python e Looker Studio (3 a 5 h economizadas por semana), o ResolveAgent e a skill de pauta, em uso pelo time de marketing.</p></div></div>
-      <div class="titem"><span class="mono">2026</span><div><h3>Leads com dono e cadência humanizada</h3><p>Pus em uso o rodízio automático de leads entre os consultores, com aviso ao gerente, e desenhei a cadência que lembra o consultor de falar com o lead na hora certa: mais humano e com foco em desenvolver o time.</p></div></div>
+      <div class="titem"><span class="mono">2026</span><div><h3>Leads com dono e cadência humanizada</h3><p>Pus em uso o rodízio automático de leads entre os consultores, com aviso ao gerente, e a cadência que lembra o consultor de falar com o lead na hora certa: mais humano e com foco em desenvolver o time. As diagnósticas marcadas aumentaram 40%.</p></div></div>
       <div class="titem"><span class="mono">Nov 2026</span><div><h3>App e skills de vídeo com IA</h3><p>Coloquei no ar o Business English e o Boa fala (apps no estilo do Duolingo, de inglês para negócios e de oratória), criei skills que levam da ideia ao Reels editado e automações de conteúdo e de postagem. Parte do que construí é confidencial; o restante está documentado no GitHub.</p></div></div>
       <div class="titem"><span class="mono">Agora</span><div><h3>Próximo capítulo</h3><p>Graduação em Administração na UFPR e aberto a oportunidades em gestão, projetos, dados, comercial e marketing.</p></div></div>
     </div>
